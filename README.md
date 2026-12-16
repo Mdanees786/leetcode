@@ -13,6 +13,7 @@
 | [0905-sort-array-by-parity](https://github.com/Mdanees786/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Mdanees786/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [1046-last-stone-weight](https://github.com/Mdanees786/leetcode/tree/master/1046-last-stone-weight) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Mdanees786/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mdanees786/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mdanees786/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -145,6 +146,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/Mdanees786/leetcode/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
