@@ -15,6 +15,7 @@
 | [0905-sort-array-by-parity](https://github.com/Mdanees786/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Mdanees786/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Mdanees786/leetcode/tree/master/1046-last-stone-weight) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Mdanees786/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mdanees786/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -41,6 +42,7 @@
 | [0905-sort-array-by-parity](https://github.com/Mdanees786/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/Mdanees786/leetcode/tree/master/0922-sort-array-by-parity-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Mdanees786/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Simulation
 |  |
@@ -142,6 +144,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/Mdanees786/leetcode/tree/master/0009-palindrome-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mdanees786/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mdanees786/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Divide and Conquer
 |  |
@@ -149,12 +152,14 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Mdanees786/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Mdanees786/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mdanees786/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Mdanees786/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Mdanees786/leetcode/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Mdanees786/leetcode/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
@@ -179,4 +184,13 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mdanees786/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Mdanees786/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Mdanees786/leetcode/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
